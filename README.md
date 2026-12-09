@@ -7,4 +7,4 @@
 https://week06-five.vercel.app
 
 ## ภาพประกอบ
-![image_url]
+![image_url](https://github.com/Chirs69143826/Week06/blob/main/Screenshot%202026-12-10%20004612.png?raw=true)
